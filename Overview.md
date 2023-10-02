@@ -1,1 +1,3 @@
 This project is a format in which to practice my spark and database management skills as well as learn Tensorflow. There are 2 I chose stock data for this. The first is that there are large amounts of stock data public available with yahoo finance providing an easy api to read the data in. the second is lots of ML resource online marker stock predictions as something that can be done with ML. This is of course not the case and I wanted to figure out why. This allowed me not only to learn some of the fundamentals of ML but also it limitations. 
+
+This project was also done using a venv which is too large for the community version of git so the code may not be directly repeatable with this repo alone 
